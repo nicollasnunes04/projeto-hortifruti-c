@@ -12,6 +12,17 @@ O programa é executado pelo terminal e apresenta as seguintes opções:
 4. **Remover fruta** – exclui uma fruta cadastrada.
 0. **Sair** – encerra o programa.
 
+## 🖥️ Prévia do projeto
+
+### Menu de opções
+![Menu de opções do CRUD](fotos/opções.png)
+
+### Listagem de frutas
+![Listagem de frutas cadastradas](fotos/listagem.png)
+
+### Arquivo de armazenamento
+![Arquivo TXT com os dados das frutas](fotos/arquivo-txt.png)
+
 ## 🛠️ Tecnologias utilizadas
 
 - Linguagem C
